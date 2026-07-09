@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-40 0 880 220" fill="none">
+  <defs>
+    <style>
+      @media (prefers-color-scheme: dark) {
+        .bg { fill: #0d1117; }
+        .title { fill: #e6edf3; }
+        .subtitle { fill: #8b949e; }
+        .accent { fill: #FA5C21; }
+        .line { stroke: #21262d; }
+        .dim { fill: #484f58; }
+      }
+      @media (prefers-color-scheme: light) {
+        .bg { fill: #ffffff; }
+        .title { fill: #1f2328; }
+        .subtitle { fill: #656d76; }
+        .accent { fill: #FA5C21; }
+        .line { stroke: #d0d7de; }
+        .dim { fill: #afb8c1; }
+      }
+
+      @keyframes blink {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.4; }
+        50% { opacity: 1; }
+      }
+      @keyframes fadein {
+        from { opacity: 0; transform: translateY(8px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+
+      .cursor { animation: blink 1.2s step-end infinite; }
+      .pulse-dot { animation: pulse 2.4s ease-in-out infinite; }
+      .fade-1 { animation: fadein 0.6s ease-out 0.2s both; }
+      .fade-2 { animation: fadein 0.6s ease-out 0.5s both; }
+      .fade-3 { animation: fadein 0.6s ease-out 0.8s both; }
+
+      .mono {
+        font-family: 'SF Mono', 'Cascadia Code', 'Fira Code', 'JetBrains Mono', 'Consolas', monospace;
+      }
+      .sans {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      }
+    </style>
+  </defs>
+
+  <rect class="bg" x="-40" width="880" height="220" rx="6"/>
+
+  <g transform="translate(-40, 0)">
+    <rect class="accent" x="0" y="0" width="145" height="2.5" rx="1"/>
+
+    <circle class="accent pulse-dot" cx="16" cy="36" r="4"/>
+    <text class="mono dim fade-1" x="28" y="40" font-size="11" letter-spacing="0.5">EARTH SOUNDING</text>
+
+    <text class="sans title fade-2" x="12" y="92" font-size="42" font-weight="700" letter-spacing="-1">Ben</text>
+    <rect class="cursor accent" x="93" y="60" width="3" height="36" rx="1"/>
+
+    <text class="mono subtitle fade-3" x="12" y="128" font-size="13.5" letter-spacing="0.3">
+      geophysics  •  open data  •  scientific infrastructure
+    </text>
+
+    <text class="mono dim" x="0" y="208" font-size="10" letter-spacing="0.5">
+      ///  ausmt · ansir · magnetotellurics · passive seismic
+    </text>
+
+    <g>
+      <rect fill="#d0d4d9" x="780" y="200" width="72" height="16" rx="4" ry="4"/>
+      <text class="mono" fill="#ffffff" x="786" y="212" font-size="10" letter-spacing="0.5">v2026.07</text>
+    </g>
+  </g>
+</svg>
